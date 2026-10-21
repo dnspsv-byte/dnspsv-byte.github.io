@@ -42,14 +42,15 @@
             <a href="#antes">1. Antes de começar</a>
             <a href="#instalar">2. Instalar o aplicativo</a>
             <a href="#primeira">3. Primeira abertura e teste grátis</a>
-            <a href="#conexao">4. Conectar ao sistema da loja</a>
-            <a href="#tela">5. Conhecendo a tela</a>
-            <a href="#teclado">6. Usando o teclado</a>
-            <a href="#leitor">7. Leitor de código de barras</a>
-            <a href="#personalizar">8. Personalizar visor, teclas e cores</a>
-            <a href="#licenca">9. Licença e pagamento</a>
-            <a href="#problemas">10. Problemas comuns</a>
-            <a href="#suporte">11. Suporte</a>
+            <a href="#demonstracao">4. Modo demonstração (sem servidor)</a>
+            <a href="#conexao">5. Conectar ao sistema da loja</a>
+            <a href="#tela">6. Conhecendo a tela</a>
+            <a href="#teclado">7. Usando o teclado</a>
+            <a href="#leitor">8. Leitor de código de barras</a>
+            <a href="#personalizar">9. Personalizar visor, teclas e cores</a>
+            <a href="#licenca">10. Licença e pagamento</a>
+            <a href="#problemas">11. Problemas comuns</a>
+            <a href="#suporte">12. Suporte</a>
         </nav>
 
         <h2 id="antes"><span class="num">1.</span>Antes de começar</h2>
@@ -93,7 +94,76 @@
             </div>
         </div>
 
-        <h2 id="conexao"><span class="num">4.</span>Conectar ao sistema da loja</h2>
+        <h2 id="demonstracao"><span class="num">4.</span>Modo demonstração (sem servidor)</h2>
+        <div class="doc-figure-row">
+            <figure class="doc-figure">
+                <img src="imagens/manual/manual_demo_inicio.jpg" alt="Primeira tela do terminal com os botões Configurar servidor e Modo demonstração" loading="lazy">
+                <figcaption>Primeira abertura: “Modo demonstração”</figcaption>
+            </figure>
+            <div>
+                <p>Quer conhecer o MTerminal antes de ligar ao sistema da loja? O <strong>Modo demonstração</strong> simula um sistema de pedidos <strong>dentro do próprio aparelho</strong>: você digita operador, mesa, produtos e quantidades e vê tudo no visor, como no salão. Nada é enviado para fora do celular.</p>
+                <ol class="doc-steps">
+                    <li>Na tela do terminal, abaixo de <strong>“SERVIDOR NÃO CONFIGURADO”</strong>, toque no botão azul <strong>“Modo demonstração”</strong>.</li>
+                    <li>A situação muda para <strong style="color:#10B981">● MODO DEMONSTRAÇÃO</strong> e o tutorial abre na tela. Para vê-lo de novo, toque no <strong>?</strong> no topo.</li>
+                    <li>O visor mostra <code>MTERMINAL DEMO</code> / <code>OPERADOR:</code>. Siga o pedido de exemplo abaixo.</li>
+                </ol>
+                <div class="callout callout-tip">
+                    <span class="callout-title">Já tem um servidor configurado?</span>
+                    <p>O botão só aparece enquanto não há servidor. Nesse caso, abra a <strong>engrenagem</strong> (⚙), ligue <strong>“Modo demonstração (sem servidor)”</strong> e toque em <strong>“Salvar e Reconectar TCP”</strong>.</p>
+                </div>
+            </div>
+        </div>
+
+        <h3>Fazer um pedido de exemplo</h3>
+        <div class="doc-figure-row">
+            <figure class="doc-figure">
+                <img src="imagens/manual/manual_demo_pedido.jpg" alt="Sequência do visor: operador, mesa, produto, quantidade e pedido enviado" loading="lazy">
+                <figcaption>O visor a cada passo do pedido</figcaption>
+            </figure>
+            <div class="doc-table-wrap">
+                <table class="doc-table">
+                    <tr><th>Passo</th><th>Digite</th><th>O visor mostra</th></tr>
+                    <tr><td><strong>Operador</strong></td><td><code>1</code> e <strong>Enter</strong></td><td><code>OPERADOR 1</code> / <code>MESA:</code></td></tr>
+                    <tr><td><strong>Mesa</strong></td><td><code>12</code> e <strong>Enter</strong></td><td><code>MESA 12 R$0,00</code> / <code>COD:</code></td></tr>
+                    <tr><td><strong>Produto</strong></td><td><code>3</code> e <strong>Enter</strong></td><td><code>CAFE EXPRESSO</code> / <code>QTD:</code></td></tr>
+                    <tr><td><strong>Quantidade</strong></td><td><code>2</code> e <strong>Enter</strong></td><td><code>+2 CAFE EXPRESSO</code> (com bip)</td></tr>
+                    <tr><td><strong>Outro produto</strong></td><td><code>1</code> e <strong>Enter</strong>, depois <strong>Enter</strong> de novo (quantidade 1)</td><td><code>+1 COCA-COLA LATA</code></td></tr>
+                    <tr><td><strong>Enviar</strong></td><td><strong>Enter</strong> com o campo vazio</td><td><code>PEDIDO ENVIADO!</code> / <code>MESA:</code></td></tr>
+                </table>
+            </div>
+        </div>
+        <p>O total da mesa aparece na primeira linha (ex.: <code>MESA 12 R$16,00</code>) a partir da tecla seguinte. Depois de enviar, digite outra mesa para começar um novo pedido.</p>
+
+        <h3>Cardápio da demonstração</h3>
+        <div class="doc-table-wrap">
+            <table class="doc-table">
+                <tr><th>Código</th><th>Produto</th><th>Preço</th></tr>
+                <tr><td><code>1</code></td><td>COCA-COLA LATA</td><td>R$ 6,00</td></tr>
+                <tr><td><code>2</code></td><td>PAO FRANCES</td><td>R$ 0,80</td></tr>
+                <tr><td><code>3</code></td><td>CAFE EXPRESSO</td><td>R$ 5,00</td></tr>
+                <tr><td><code>4</code></td><td>X-SALADA</td><td>R$ 22,00</td></tr>
+                <tr><td><code>5</code></td><td>SUCO LARANJA</td><td>R$ 9,00</td></tr>
+                <tr><td><code>10</code></td><td>CERVEJA 600ML</td><td>R$ 14,00</td></tr>
+                <tr><td>outro código</td><td>ITEM + código (ex.: lido pela câmera)</td><td>R$ 10,00</td></tr>
+            </table>
+        </div>
+
+        <h3>Teclas na demonstração</h3>
+        <ul>
+            <li><strong>Bck:</strong> apaga o último dígito digitado.</li>
+            <li><strong>Del:</strong> volta um passo. Na quantidade, volta ao código do produto; no código do produto, cancela o pedido da mesa (<code>PEDIDO CANCELADO</code>); na mesa, volta ao operador.</li>
+            <li><strong>Código de Barras:</strong> lê o código pela câmera e envia como código do produto.</li>
+            <li><strong>Enter</strong> com o campo vazio no operador ou na mesa não faz nada: o app continua pedindo o dado.</li>
+        </ul>
+
+        <h3>Sair da demonstração</h3>
+        <ol class="doc-steps">
+            <li>Toque na <strong>engrenagem</strong> (⚙) e desligue <strong>“Modo demonstração (sem servidor)”</strong>.</li>
+            <li>Preencha o <strong>IP do Servidor</strong> e a <strong>Porta</strong> do sistema da loja (veja a próxima seção).</li>
+            <li>Toque em <strong>“Salvar e Reconectar TCP”</strong>. A situação muda para <strong style="color:#10B981">● CONECTADO</strong>.</li>
+        </ol>
+
+        <h2 id="conexao"><span class="num">5.</span>Conectar ao sistema da loja</h2>
         <div class="doc-figure-row">
             <figure class="doc-figure">
                 <img src="imagens/manual/manual_config_conexao.jpg" alt="Configurações de conexão: IP do servidor, porta e identificador" loading="lazy">
@@ -115,7 +185,7 @@
             </div>
         </div>
 
-        <h2 id="tela"><span class="num">5.</span>Conhecendo a tela</h2>
+        <h2 id="tela"><span class="num">6.</span>Conhecendo a tela</h2>
         <div class="doc-figure-row">
             <figure class="doc-figure">
                 <img src="imagens/manual/manual_terminal.jpg" alt="Tela principal do MTerminal conectada, com visor e teclado" loading="lazy">
@@ -128,6 +198,8 @@
                     <li><strong>Situação da conexão:</strong>
                         <ul>
                             <li><strong style="color:#10B981">● CONECTADO</strong>: pronto para usar;</li>
+                            <li><strong style="color:#10B981">● MODO DEMONSTRAÇÃO</strong>: ligado ao sistema simulado do aparelho (veja a seção 4);</li>
+                            <li><strong style="color:#F59E0B">● SERVIDOR NÃO CONFIGURADO</strong>: falta informar o IP do servidor. Toque em <strong>“Configurar servidor”</strong> ou experimente o <strong>“Modo demonstração”</strong>;</li>
                             <li><strong style="color:#F59E0B">● CONECTANDO...</strong>: tentando falar com o sistema;</li>
                             <li><strong style="color:#EF4444">● ERRO CONEXÃO / DESCONECTADO</strong>: sem conexão; o motivo aparece logo abaixo. Toque na faixa para tentar de novo.</li>
                         </ul>
@@ -143,7 +215,7 @@
             </div>
         </div>
 
-        <h2 id="teclado"><span class="num">6.</span>Usando o teclado</h2>
+        <h2 id="teclado"><span class="num">7.</span>Usando o teclado</h2>
         <p>O que cada tecla faz depende do seu sistema de automação, mas o padrão dos microterminais é este:</p>
         <div class="doc-table-wrap">
             <table class="doc-table">
@@ -158,7 +230,7 @@
         </div>
         <p>Cada toque dá uma leve vibração e, se ativado, um bip. As teclas só são enviadas quando o terminal está <strong>CONECTADO</strong>.</p>
 
-        <h2 id="leitor"><span class="num">7.</span>Leitor de código de barras</h2>
+        <h2 id="leitor"><span class="num">8.</span>Leitor de código de barras</h2>
         <div class="doc-figure-row">
             <figure class="doc-figure">
                 <img src="imagens/tela_leitor_barcode.jpg" alt="Leitor de código de barras pela câmera" loading="lazy">
@@ -179,7 +251,7 @@
             </div>
         </div>
 
-        <h2 id="personalizar"><span class="num">8.</span>Personalizar visor, teclas e cores</h2>
+        <h2 id="personalizar"><span class="num">9.</span>Personalizar visor, teclas e cores</h2>
         <div class="doc-figure-row">
             <figure class="doc-figure">
                 <img src="imagens/manual/manual_config_visor_teclas.jpg" alt="Configurações de formato do visor, códigos das teclas, tema e preferências" loading="lazy">
@@ -213,7 +285,7 @@
             </figure>
         </div>
 
-        <h2 id="licenca"><span class="num">9.</span>Licença e pagamento</h2>
+        <h2 id="licenca"><span class="num">10.</span>Licença e pagamento</h2>
         <div class="doc-table-wrap">
             <table class="doc-table">
                 <tr><th>Situação</th><th>O que acontece</th></tr>
@@ -250,7 +322,7 @@
         </div>
         <p>Reembolsos seguem a política da Google Play e o direito de arrependimento de 7 dias do Código de Defesa do Consumidor. Veja os <a href="termos.html">Termos de Uso</a>.</p>
 
-        <h2 id="problemas"><span class="num">10.</span>Problemas comuns</h2>
+        <h2 id="problemas"><span class="num">11.</span>Problemas comuns</h2>
         <div class="doc-figure-row">
             <figure class="doc-figure">
                 <img src="imagens/manual/manual_erro_conexao.jpg" alt="Tela com erro de conexão" loading="lazy">
@@ -279,8 +351,8 @@
         <h3>Comprei, mas o app continua pedindo a compra</h3>
         <p>Verifique a internet e toque em <strong>“Já comprei: restaurar compra”</strong>. Pagamentos pendentes (ex.: boleto) liberam a licença assim que a Google Play confirmar.</p>
 
-        <h2 id="suporte"><span class="num">11.</span>Suporte</h2>
-        <p>Dúvidas sobre o aplicativo, a licença ou o pagamento: <a href="mailto:suporte.dns.apps@gmail.com?subject=MTerminal">suporte.dns.apps@gmail.com</a>. No app, o atalho fica em <strong>Configurações → Sobre → Suporte</strong>.</p>
+        <h2 id="suporte"><span class="num">12.</span>Suporte</h2>
+        <p>Dúvidas sobre o aplicativo, a licença ou o pagamento: <a href="mailto:suporte.dns.apps@gmail.com?subject=MTerminal">suporte.dns.apps@gmail.com</a>. No app, os atalhos ficam em <strong>Configurações → Sobre</strong>: <strong>Manual do usuário</strong> (esta página) e <strong>Suporte</strong>.</p>
         <p>Dúvidas sobre cardápio, mesas, operadores, impressão e regras do seu estabelecimento são do <strong>sistema de automação</strong>: fale com o fornecedor dele.</p>
         <figure class="doc-figure doc-figure-wide" style="margin-top:20px">
             <img src="imagens/manual/manual_config_licenca_sobre.jpg" alt="Configurações: licença, termos, privacidade, site e suporte" loading="lazy">
